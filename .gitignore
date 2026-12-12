@@ -1,0 +1,14 @@
+# Compiled output
+bin/
+out/
+*.class
+
+# IDE
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# OS
+.DS_Store
